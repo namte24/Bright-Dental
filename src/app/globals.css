@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Brand palette from the brief: deep navy, dental blue, white, light blue. */
+@theme {
+  --color-navy-950: #0a1d40;
+  --color-navy-900: #0f2a5c;
+  --color-navy-800: #17387a;
+  --color-brand-700: #1a5a9e;
+  --color-brand-600: #1f6fb8; /* dental blue — primary accent */
+  --color-brand-500: #3a8bd1;
+  --color-sky-100: #e6f1fb;   /* light blue surfaces */
+  --color-sky-50: #f3f8fd;
+  --color-ink: #1b2433;       /* body text */
+  --color-muted: #55627a;     /* secondary text (passes AA on white) */
+  --color-line: #d8e3f0;
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
